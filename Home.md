@@ -5,7 +5,7 @@
 | Что у вас есть | Что открыть | Что получится |
 | --- | --- | --- |
 | Запись экрана, диктофона или встречи | [Транскрибация](https://github.com/calleograph/ismanager/wiki/recordings) | Редактируемая стенограмма русской речи и файл TXT |
-| Текст, таблица или пакет заявок | [Обезличивание](https://github.com/calleograph/ismanager/wiki/redaction) | Проверенный результат по каждому документу, готовые тексты в ZIP |
+| Текст, один документ или несколько заявок | [Обезличивание](https://github.com/calleograph/ismanager/wiki/redaction) | Отдельный результат или пакет с готовыми текстами в ZIP |
 | Требования к новому паролю | [Генератор паролей](https://github.com/calleograph/ismanager/wiki/passwords) | Варианты из слов, своей фразы или случайных символов |
 | Сведения об информационной системе | [Модель угроз](https://github.com/calleograph/ismanager/wiki/threat-model) | Сохранённая анкета и комплект документов Word |
 
