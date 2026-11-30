@@ -15,6 +15,6 @@
 
 Для новой установки сначала выберите, как сотрудники откроют систему из сети. На общем сервере IS Manager можно поставить рядом с другими контейнерами и опубликовать через существующий Nginx. [Установка и сетевой адрес](https://github.com/calleograph/ismanager/wiki/install)
 
-После установки администратор подключает каталог, назначает права, при необходимости настраивает обработку общей папки и следит за выпусками. [Вход и права](https://github.com/calleograph/ismanager/wiki/access) · [Обработка папок](https://github.com/calleograph/ismanager/wiki/folders) · [Обновление и резервная копия](https://github.com/calleograph/ismanager/wiki/updates)
+После установки администратор подключает каталог, назначает права, при необходимости настраивает обработку общей папки и следит за выпусками. [Вход и права](https://github.com/calleograph/ismanager/wiki/access) · [Обработка папок](https://github.com/calleograph/ismanager/wiki/folders) · [Языковые модели](https://github.com/calleograph/ismanager/wiki/llm) · [Обновление и резервная копия](https://github.com/calleograph/ismanager/wiki/updates)
 
 <!-- Welcome to the ismanager wiki! -->
